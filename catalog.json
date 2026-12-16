@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "plugins": [
+    {
+      "id": "org.bbeemod.scene-editor",
+      "name": "场景编辑器",
+      "version": "1.1.0",
+      "tag": "scene-editor-v1.1.0",
+      "asset": "scene-editor.bbeeplugin",
+      "sha256": "6f85cf239b611dd70f033c2461478f71ee024458136d1a52321006c25d07d763"
+    }
+  ]
+}
