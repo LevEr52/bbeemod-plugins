@@ -11,8 +11,12 @@
 | 角色虚拟输入 | 1.0.0 | 游戏启动时激活。 |
 | 大厅 Avatar 配色 | 1.0.0 | 游戏启动时激活。 |
 | 调色工坊 | 1.0.0 | 游戏启动时激活。 |
+| 指定场景训练 | 1.0.0 | 首次打开页面时加载。可退出插件创建的离线训练并直接返回大厅。 |
+| 怪物生成 | 1.0.0 | 首次打开页面时加载。支持离线刷怪和友军观战。 |
+| 角色切换 | 1.0.0 | 首次打开页面时加载。支持在离线战斗中切换角色及返回原角色。 |
+| 结局播放 | 1.0.0 | 首次打开页面时加载。播放会写入结局记录并返回登录界面。 |
 
-四个启动插件需要 BBEE Mod 插件 SDK 1.1.0 或与其兼容的 1.x 宿主。
+四个启动插件需要 BBEE Mod 插件 SDK 1.1.0 或更高的 1.x 版本。指定场景训练、怪物生成、角色切换和结局播放需要 SDK 1.2.0 或更高的 1.x 版本。按需加载的插件已在本次运行中激活时，切换版本后请重启游戏。
 
 ## 在游戏内安装和更新
 
@@ -30,6 +34,10 @@
 | 角色虚拟输入 | [1.0.0 .bbeeplugin](https://github.com/LevEr52/bbeemod-plugins/releases/download/actor-virtual-input-v1.0.0/org.bbeemod.actor-virtual-input-1.0.0.bbeeplugin) |
 | 大厅 Avatar 配色 | [1.0.0 .bbeeplugin](https://github.com/LevEr52/bbeemod-plugins/releases/download/avatar-skin-colors-v1.0.0/org.bbeemod.avatar-skin-colors-1.0.0.bbeeplugin) |
 | 调色工坊 | [1.0.0 .bbeeplugin](https://github.com/LevEr52/bbeemod-plugins/releases/download/palette-workshop-v1.0.0/org.bbeemod.palette-workshop-1.0.0.bbeeplugin) |
+| 指定场景训练 | [1.0.0 .bbeeplugin](https://github.com/LevEr52/bbeemod-plugins/releases/download/scene-training-v1.0.0/org.bbeemod.scene-training-1.0.0.bbeeplugin) |
+| 怪物生成 | [1.0.0 .bbeeplugin](https://github.com/LevEr52/bbeemod-plugins/releases/download/monster-spawn-v1.0.0/org.bbeemod.monster-spawn-1.0.0.bbeeplugin) |
+| 角色切换 | [1.0.0 .bbeeplugin](https://github.com/LevEr52/bbeemod-plugins/releases/download/role-switch-v1.0.0/org.bbeemod.role-switch-1.0.0.bbeeplugin) |
+| 结局播放 | [1.0.0 .bbeeplugin](https://github.com/LevEr52/bbeemod-plugins/releases/download/ending-playback-v1.0.0/org.bbeemod.ending-playback-1.0.0.bbeeplugin) |
 
 玩家无需 GitHub 登录、Developer Mode、Inspector 或手机 MCP。插件与游戏共享脚本环境，请只安装可信代码。
 

@@ -40,6 +40,38 @@
       "tag": "palette-workshop-v1.0.0",
       "asset": "org.bbeemod.palette-workshop-1.0.0.bbeeplugin",
       "sha256": "9f33482aba1c6dcf4554c856761a0dd94efb59327fda559a5ec979058d1197cf"
+    },
+    {
+      "id": "org.bbeemod.scene-training",
+      "name": "指定场景训练",
+      "version": "1.0.0",
+      "tag": "scene-training-v1.0.0",
+      "asset": "org.bbeemod.scene-training-1.0.0.bbeeplugin",
+      "sha256": "6082038ff689aa5e1b8fb056171f64ba8fbd6e98f7d0614cce5be1cdce165545"
+    },
+    {
+      "id": "org.bbeemod.monster-spawn",
+      "name": "怪物生成",
+      "version": "1.0.0",
+      "tag": "monster-spawn-v1.0.0",
+      "asset": "org.bbeemod.monster-spawn-1.0.0.bbeeplugin",
+      "sha256": "08320c50acbb08f13463716bbf00c3db9c5a2a3b31cd8d7155c4196fcfdb9b79"
+    },
+    {
+      "id": "org.bbeemod.role-switch",
+      "name": "角色切换",
+      "version": "1.0.0",
+      "tag": "role-switch-v1.0.0",
+      "asset": "org.bbeemod.role-switch-1.0.0.bbeeplugin",
+      "sha256": "584acb4da2891b9ab00ffb419e5840e5ce8bf1ce1791665be9329acbfc36fac1"
+    },
+    {
+      "id": "org.bbeemod.ending-playback",
+      "name": "结局播放",
+      "version": "1.0.0",
+      "tag": "ending-playback-v1.0.0",
+      "asset": "org.bbeemod.ending-playback-1.0.0.bbeeplugin",
+      "sha256": "6ae978c1d1671fac037f2f4b3741b418a9751181b16e519bcad65167868abb8f"
     }
   ]
 }
