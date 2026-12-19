@@ -1,18 +1,38 @@
 # BBEE PuerTS 插件
 
-这里提供 BBEE Mod 游戏内插件管理器使用的公开签名包。场景编辑器 1.1.0 支持游戏 FullVersion 1.1.8.146975.5。
+这里提供 BBEE Mod 游戏内插件管理器使用的公开签名包。当前插件支持游戏 FullVersion 1.1.8.146975.5。
+
+## 可安装插件
+
+| 插件 | 版本 | 生效方式 |
+| --- | --- | --- |
+| 场景编辑器 | 1.1.0 | 首次打开页面时加载。已运行时切换版本需重启。 |
+| 角色材质覆盖 | 1.0.0 | 游戏启动时激活，包含角色材质覆盖和材质配置目录两个页面。 |
+| 角色虚拟输入 | 1.0.0 | 游戏启动时激活。 |
+| 大厅 Avatar 配色 | 1.0.0 | 游戏启动时激活。 |
+| 调色工坊 | 1.0.0 | 游戏启动时激活。 |
+
+四个启动插件需要 BBEE Mod 插件 SDK 1.1.0 或与其兼容的 1.x 宿主。
 
 ## 在游戏内安装和更新
 
-1. 使用支持 GitHub 插件目录的 BBEE Mod 宿主，打开 ImGui 的「开发者工具 → 插件管理」。页面首次打开时会检查 GitHub，也可点「检查 GitHub 插件和更新」重新检查。
-2. 在「GitHub 可安装插件」选择要下载的插件。核对签名、版本、游戏构建和权限，点「安装并启用」。
-3. 场景编辑器在游戏内开发者工具抽屉中打开。屏幕中央三指短触，或用左 Ctrl + F10。
-4. 新版本会显示在对应的「已安装插件」条目下。更新停用的插件会保留停用状态。若场景编辑器在当前游戏进程中已打开过，切换版本后重启游戏。
+1. 使用当前 BBEE Mod 宿主，打开 ImGui 的「开发者工具 → 插件管理」。页面首次打开时会检查 GitHub，也可点「检查 GitHub 插件和更新」重新检查。
+2. 在「GitHub 可安装插件」选择要下载的插件。核对签名、版本、游戏构建和权限，点「安装并启用」。启动插件安装、启用、更新或回退后需要重启游戏。
+3. 屏幕中央三指短触或按左 Ctrl + F10，打开游戏内开发者工具抽屉并选择插件页面。
+4. 新版本会显示在对应的「已安装插件」条目下。更新停用的插件会保留停用状态。可选择「回退到」切换至保留的版本。
 
-可选择「回退到」切换至保留的版本。「停用」会保留安装包，「卸载插件」会删除全部已安装版本。也可在「选择文件导入」手动导入签名的 .bbeeplugin 文件。[场景编辑器安装包](https://github.com/LevEr52/bbeemod-plugins/releases/download/scene-editor-v1.1.0/scene-editor.bbeeplugin)
+「停用」会保留安装包。「卸载插件」会删除全部已安装版本，保留场景 Recipe、Redirect 配置和本地调色方案。启动插件停用或卸载后请重启游戏，以彻底恢复游戏状态。也可从下表获取签名包，在插件管理中选择文件导入。
 
-不需要 GitHub 登录、Developer Mode、Inspector 或手机 MCP。插件与游戏共享脚本环境，请只安装可信代码。
+| 插件 | 离线安装包 |
+| --- | --- |
+| 场景编辑器 | [1.1.0 .bbeeplugin](https://github.com/LevEr52/bbeemod-plugins/releases/download/scene-editor-v1.1.0/scene-editor.bbeeplugin) |
+| 角色材质覆盖 | [1.0.0 .bbeeplugin](https://github.com/LevEr52/bbeemod-plugins/releases/download/actor-material-override-v1.0.0/org.bbeemod.actor-material-override-1.0.0.bbeeplugin) |
+| 角色虚拟输入 | [1.0.0 .bbeeplugin](https://github.com/LevEr52/bbeemod-plugins/releases/download/actor-virtual-input-v1.0.0/org.bbeemod.actor-virtual-input-1.0.0.bbeeplugin) |
+| 大厅 Avatar 配色 | [1.0.0 .bbeeplugin](https://github.com/LevEr52/bbeemod-plugins/releases/download/avatar-skin-colors-v1.0.0/org.bbeemod.avatar-skin-colors-1.0.0.bbeeplugin) |
+| 调色工坊 | [1.0.0 .bbeeplugin](https://github.com/LevEr52/bbeemod-plugins/releases/download/palette-workshop-v1.0.0/org.bbeemod.palette-workshop-1.0.0.bbeeplugin) |
+
+玩家无需 GitHub 登录、Developer Mode、Inspector 或手机 MCP。插件与游戏共享脚本环境，请只安装可信代码。
 
 ## 发布插件
 
-上传由项目发布密钥签名的 .bbeeplugin 附件，确认其可匿名下载。随后在 [catalog.json](catalog.json) 为该插件新增或更新一项，填写签名清单中的插件 ID、名称、版本，填写 Release 标签、附件名称及附件 SHA-256。每个插件保留独立记录，游戏会在下一次检查时读取更新。
+上传由项目发布密钥签名的 .bbeeplugin 附件，确认其可匿名下载。随后在 [catalog.json](catalog.json) 为该插件新增或更新一项，填写签名清单中的插件 ID、名称、版本及 Release 标签、附件名称与附件 SHA-256。每个插件保留独立记录，游戏会在下一次检查时读取更新。

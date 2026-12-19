@@ -8,6 +8,38 @@
       "tag": "scene-editor-v1.1.0",
       "asset": "scene-editor.bbeeplugin",
       "sha256": "6f85cf239b611dd70f033c2461478f71ee024458136d1a52321006c25d07d763"
+    },
+    {
+      "id": "org.bbeemod.actor-material-override",
+      "name": "角色材质覆盖",
+      "version": "1.0.0",
+      "tag": "actor-material-override-v1.0.0",
+      "asset": "org.bbeemod.actor-material-override-1.0.0.bbeeplugin",
+      "sha256": "0e7ca4e236d7855499fe593cd6859891906c2a7059e400caebd84bda59d7876c"
+    },
+    {
+      "id": "org.bbeemod.actor-virtual-input",
+      "name": "角色虚拟输入",
+      "version": "1.0.0",
+      "tag": "actor-virtual-input-v1.0.0",
+      "asset": "org.bbeemod.actor-virtual-input-1.0.0.bbeeplugin",
+      "sha256": "aa329189e6cb34440127b900639f14e2f3f34cee9ba84ba414b6fd08abb79f8e"
+    },
+    {
+      "id": "org.bbeemod.avatar-skin-colors",
+      "name": "大厅 Avatar 配色",
+      "version": "1.0.0",
+      "tag": "avatar-skin-colors-v1.0.0",
+      "asset": "org.bbeemod.avatar-skin-colors-1.0.0.bbeeplugin",
+      "sha256": "2e9fb281ce430b5c3670f32c27f67b7bb52c35d8ada9e7692448917f529f27c7"
+    },
+    {
+      "id": "org.bbeemod.palette-workshop",
+      "name": "调色工坊",
+      "version": "1.0.0",
+      "tag": "palette-workshop-v1.0.0",
+      "asset": "org.bbeemod.palette-workshop-1.0.0.bbeeplugin",
+      "sha256": "9f33482aba1c6dcf4554c856761a0dd94efb59327fda559a5ec979058d1197cf"
     }
   ]
 }
