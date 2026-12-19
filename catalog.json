@@ -73,5 +73,16 @@
       "asset": "org.bbeemod.ending-playback-1.0.0.bbeeplugin",
       "sha256": "6ae978c1d1671fac037f2f4b3741b418a9751181b16e519bcad65167868abb8f"
     }
+  ],
+  "sdkReleases": [
+    {
+      "id": "org.bbeemod.monster-spawn",
+      "name": "怪物生成",
+      "version": "1.1.0",
+      "tag": "monster-spawn-v1.1.0",
+      "asset": "org.bbeemod.monster-spawn-1.1.0.bbeeplugin",
+      "sha256": "b7547cb11d95f0306b6c28f9c2486250bb99c41ee0e56cf7763dc55f5aae05c7",
+      "hostApi": ">=1.3.0 <2.0.0"
+    }
   ]
 }
